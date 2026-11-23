@@ -35,22 +35,27 @@
 | Лекция 7. Classes-3 | 27.10.26 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-07/main.html) |
 | Лекция 8. Classes-3 II | 17.11.26 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-08/main.html) |
 | Семинар 7 | 17.11.26 20:00 | [godbolt1](https://godbolt.org/z/qc6ds9Mzj), [gb2](https://godbolt.org/z/MMM4WfTWe), [gb3](https://godbolt.org/z/G6qd8avET) |
-| КР 2 | XX.11.26 XX:XX | |
-
-    
+| КР 2 | 24.11.26 18:30 | |
+| Лекция 9. | 01.12.2026 18:30 | |
+| Лекция 10. | 08.12.2026 18:30 | |
+| Лекция 11. | 15.12.2026 18:30 | |
+| КР 3 | 22.12.2026 18:30 | |
+| Лекция 12. | 29.12.2026 18:30 | |
 
 ## ⚠️ Задания и дедлайны
 
 > 🕒 **Timezone:** Все дедлайны **Europe/Moscow (MSK), UTC+3**.
 
-| Задание | Дедлайн | Ссылка |
-|---------|---------|--------|
-| sem01-cls01 | 16.09.26 23:59 | check email |
-| sem01-cls02 | 22.09.26 18:30 | check email |
-| sem01-cls03 | 29.09.26 18:30 | check email |
-| 2026-ha1 | 02.10.26 23:59, 11.10.26 23:59, 19.10.26 23:59 | check email |
-| sem01-cls04 | 06.10.26 18:30 | check email |
-| sem01-cls05 | 20.10.26 18:30 | check email |
-| sem01-cls06 | 27.10.26 18:30 | check email |
-| sem01-cls07 | 24.11.26 18:30 | check email |
+| Задание | Дедлайн |
+|---------|---------|
+| sem01-cls01 | 16.09.26 23:59 |
+| sem01-cls02 | 22.09.26 18:30 | 
+| sem01-cls03 | 29.09.26 18:30 | 
+| 2026-ha1 | 02.10.26 23:59, 11.10.26 23:59, 19.10.26 23:59 | 
+| sem01-cls04 | 06.10.26 18:30 | 
+| sem01-cls05 | 20.10.26 18:30 | 
+| sem01-cls06 | 27.10.26 18:30 | 
+| 2026-ha2 | 23.10.26 23:59, 01.11.2026 23:59, 19.11.26 23:59 |
+| sem01-cls07 | 24.11.26 18:30 |
+| 2026-ha3 | 26.11.26 23:59, 05.12.2026 23:59, 13.12.26 23:59 |
 
