@@ -36,11 +36,10 @@
 | Лекция 8. Classes-3 II | 17.11.26 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-08/main.html) |
 | Семинар 7 | 17.11.26 20:00 | [godbolt1](https://godbolt.org/z/qc6ds9Mzj), [gb2](https://godbolt.org/z/MMM4WfTWe), [gb3](https://godbolt.org/z/G6qd8avET) |
 | КР 2 | 24.11.26 18:30 | |
-| Лекция 9. | 01.12.2026 18:30 | |
-| Лекция 10. | 08.12.2026 18:30 | |
-| Лекция 11. | 15.12.2026 18:30 | |
+| Лекция 9. | 08.12.2026 18:30 | |
+| Лекция 10. | 15.12.2026 18:30 | |
 | КР 3 | 22.12.2026 18:30 | |
-| Лекция 12. | 29.12.2026 18:30 | |
+| Лекция 11. | 29.12.2026 18:30 | |
 
 ## ⚠️ Задания и дедлайны
 
