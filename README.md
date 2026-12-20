@@ -38,8 +38,11 @@
 | КР 2 | 24.11.26 18:30 | |
 | Лекция 9. Value Categories. Move Semantics. | 08.12.2026 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-09/main.html)  |
 | Лекция 10. | 15.12.2026 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-10/main.html) |
-| КР 3 | 22.12.2026 18:30 | |
-| Лекция 11. | 29.12.2026 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-11/main.html) |
+| Семинар | 15.12.2026 20:00 |  |
+| Лекция 11. | 22.12.2026 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-11/main.html) |
+| Семинар | 22.12.2026 20:00 |
+| КР 3 | 29.12.2026 18:30 | |
+
 
 ## ⚠️ Задания и дедлайны
 
