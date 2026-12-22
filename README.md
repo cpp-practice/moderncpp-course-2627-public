@@ -41,7 +41,7 @@
 | Лекция 10. | 15.12.2026 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-10/main.html) |
 | Семинар 9+10 | 15.12.2026 20:00 | [godbolt](https://godbolt.org/z/Eczv99v5n) |
 | Лекция 11. | 22.12.2026 18:30 | [slides](https://htmlpreview.github.io/?https://github.com/cpp-practice/moderncpp-course-2627-public/blob/main/semester-01/lec-01-11/main.html) |
-| Семинар11 | 22.12.2026 20:00 |  |
+| Семинар 11 | 22.12.2026 20:00 | [godbolt1](https://godbolt.org/z/x98x5xoWo), [gb2](https://godbolt.org/z/xsoaTcsKG) |
 | КР 3 | 29.12.2026 18:30 | |
 
 
